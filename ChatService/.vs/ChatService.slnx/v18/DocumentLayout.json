@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\data\\chatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:data\\chatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\chatservice\\chatservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{05A526C0-8297-63B6-EB2D-B56EA4385F0D}|ChatService.csproj|solutionrelative:chatservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-28T13:36:32.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChatService",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\ChatService.csproj",
+              "RelativeDocumentMoniker": "ChatService.csproj",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\ChatService.csproj",
+              "RelativeToolTip": "ChatService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T13:36:28.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T16:48:51.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:47:36.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MessagesController.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Controllers\\MessagesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MessagesController.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Controllers\\MessagesController.cs",
+              "RelativeToolTip": "Controllers\\MessagesController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:44:00.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatDbContext.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Data\\ChatDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ChatDbContext.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Data\\ChatDbContext.cs",
+              "RelativeToolTip": "Data\\ChatDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:43:18.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "Models\\ChatMessage.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:39:43.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\ChatService\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-21T16:08:05.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

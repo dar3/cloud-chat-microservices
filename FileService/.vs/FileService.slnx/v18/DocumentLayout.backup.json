@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\fileservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\fileservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\fileservice\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|solutionrelative:controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\fileservice\\models\\filemetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|solutionrelative:models\\filemetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\fileservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2729E5BA-BA76-3004-C56F-CBF8F6AF2095}|FileService.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T17:37:08.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilesController.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Controllers\\FilesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FilesController.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Controllers\\FilesController.cs",
+              "RelativeToolTip": "Controllers\\FilesController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAuwCcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:35:11.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:34:41.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileMetadata.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Models\\FileMetadata.cs",
+              "RelativeDocumentMoniker": "Models\\FileMetadata.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Models\\FileMetadata.cs",
+              "RelativeToolTip": "Models\\FileMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:31:55.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\FileService\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-21T16:09:55.785Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

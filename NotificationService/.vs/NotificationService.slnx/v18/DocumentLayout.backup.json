@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\notificationservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:notificationservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\models\\notificationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:models\\notificationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\models\\notificationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:models\\notificationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|d:\\documents\\programming_projects\\c_sharp_projects\\chatappmicroservices\\notificationservice\\notificationservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DA725749-A24A-EF5D-5B12-1F478E33C228}|NotificationService.csproj|solutionrelative:notificationservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotificationService.http",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\NotificationService.http",
+              "RelativeDocumentMoniker": "NotificationService.http",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\NotificationService.http",
+              "RelativeToolTip": "NotificationService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-28T14:00:04.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotificationService",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\NotificationService.csproj",
+              "RelativeDocumentMoniker": "NotificationService.csproj",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\NotificationService.csproj",
+              "RelativeToolTip": "NotificationService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T13:57:17.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T17:51:51.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotificationsController.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:50:50.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:50:14.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificationRequestDto.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Models\\NotificationRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\NotificationRequestDto.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Models\\NotificationRequestDto.cs",
+              "RelativeToolTip": "Models\\NotificationRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:49:50.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotificationLog.cs",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Models\\NotificationLog.cs",
+              "RelativeDocumentMoniker": "Models\\NotificationLog.cs",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Models\\NotificationLog.cs",
+              "RelativeToolTip": "Models\\NotificationLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:49:31.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Documents\\Programming_projects\\c_sharp_projects\\ChatAppMicroservices\\NotificationService\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-21T16:11:47.9Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
